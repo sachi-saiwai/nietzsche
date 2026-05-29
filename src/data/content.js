@@ -4,7 +4,7 @@ export const profile = {
   years: '1844 — 1900',
   role: '哲学者 · 古典文献学者 · 詩人',
   tagline: '神は死んだ。しかし、人間はまだその影の中で生きている。',
-  portrait: '/nietzsche-portrait.jpg',
+  portrait: `${import.meta.env.BASE_URL}nietzsche-portrait.jpg`,
   portraitCredit:
     'Friedrich Hartmann, ca. 1875（Wikimedia Commons · パブリックドメイン）',
 }
